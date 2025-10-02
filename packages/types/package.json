@@ -1,0 +1,36 @@
+{
+  "name": "@universal-workflow-engine/types",
+  "version": "0.1.0",
+  "description": "TypeScript type definitions for Universal Workflow Engine",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -b",
+    "clean": "rimraf dist *.tsbuildinfo",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint src --ext .ts",
+    "test": "jest --passWithNoTests"
+  },
+  "keywords": [
+    "workflow",
+    "types",
+    "typescript",
+    "bpmn"
+  ],
+  "author": "BigBase Team",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.5",
+    "@types/node": "^20.8.0",
+    "jest": "^29.7.0",
+    "rimraf": "^5.0.5",
+    "typescript": "^5.2.2"
+  }
+}

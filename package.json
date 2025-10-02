@@ -1,0 +1,64 @@
+{
+  "name": "universal-workflow-engine",
+  "version": "0.1.0",
+  "description": "Multi-platform workflow execution engine with advanced debugging capabilities",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "bootstrap": "lerna bootstrap",
+    "build": "tsc && lerna run build",
+    "build:watch": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:integration": "node tests/integration/test-integration.js",
+    "test:integration-infrastructure": "node tests/integration/test-integration-infrastructure.js",
+    "test:functional": "node tools/testing/functional-test.js",
+    "test:real": "node tools/testing/real-test.js",
+    "analyze": "node tools/analysis/analyze-implementation.js",
+    "report": "node tools/analysis/final-test-report.js",
+    "lint": "lerna run lint",
+    "clean": "lerna clean && rimraf node_modules dist",
+    "dev": "tsc --watch",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-decorators": "^7.28.0",
+    "@babel/plugin-transform-class-properties": "^7.27.1",
+    "@babel/plugin-transform-private-methods": "^7.27.1",
+    "@types/jest": "^29.5.5",
+    "@types/node": "^20.8.0",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "eslint": "^8.50.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-import": "^2.28.0",
+    "jest": "^29.7.0",
+    "lerna": "^7.3.0",
+    "prettier": "^3.0.3",
+    "rimraf": "^5.0.5",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bigbase/universal-workflow-engine.git"
+  },
+  "keywords": [
+    "workflow",
+    "bpmn",
+    "engine",
+    "multi-platform",
+    "typescript",
+    "debugging"
+  ],
+  "author": "BigBase Team",
+  "license": "MIT"
+}

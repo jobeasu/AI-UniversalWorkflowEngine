@@ -1,0 +1,27 @@
+{
+  "version": "0.1.0",
+  "npmClient": "npm",
+
+  "packages": [
+    "packages/*"
+  ],
+  "command": {
+    "publish": {
+      "ignoreChanges": [
+        "*.md",
+        "**/__tests__/**",
+        "**/*.test.ts"
+      ],
+      "message": "chore(release): publish",
+      "registry": "https://registry.npmjs.org"
+    },
+    "bootstrap": {
+      "ignore": "docs",
+      "npmClientArgs": ["--no-package-lock"]
+    },
+    "version": {
+      "allowBranch": ["main", "release/*"],
+      "message": "chore(release): version %s"
+    }
+  }
+}
